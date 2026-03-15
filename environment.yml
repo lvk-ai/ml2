@@ -1,0 +1,10 @@
+name: ml2
+channels:
+- defaults
+dependencies:
+- python=3.8
+- jupyter=1.0.0
+- matplotlib=3.5.2
+- numpy=1.22
+- scipy=1.7.1
+- tqdm
